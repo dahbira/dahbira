@@ -36,7 +36,7 @@
 
 </div>
 
-**Also working with:** Nessus · OpenVAS · TCP/IP & subnetting (VLSM) · MITRE ATT&CK · log analysis · vulnerability reporting
+**Also working with:** Nessus · OpenVAS · TCP/IP & subnetting (VLSM) · MITRE ATT&CK · IAM & cloud security · log analysis · vulnerability reporting
 
 ---
 
@@ -46,8 +46,8 @@
 |---------|-------------|-------|
 | 🖥️ [Virtualized Lab Portfolio](https://github.com/dahbira/virtualized-lab-portfolio) | Secure two-VM lab in VirtualBox — Windows 11 + Ubuntu 22.04 on an isolated 192.168.1.0/24 segment, hardened with host firewalls and key-only SSH, verified end to end | VirtualBox, Netplan, UFW, PowerShell |
 | 🔍 [Vulnerability Assessment](https://github.com/dahbira/vulnerability-assessment-lab) | Client-style assessment of the lab network — Nmap + Nessus/OpenVAS scanning, CVSS v3.1-rated findings, prioritized remediation plan | Nmap, Nessus, OpenVAS |
+| ☁️ [Cloud Security Assessment](https://github.com/dahbira/cloud-security-assessment) | FinTrust Bank case study — risk analysis of an exposed cloud portal, hardened target architecture with diagrams, shared responsibility mapping, verification plan | IAM, VPC, WAF, KMS |
 | 🛡️ Home SOC Lab | Virtual SOC environment monitoring endpoints; simulated attacks with full detection timeline (attack → alert → triage) | Wazuh, ELK, Sysmon |
-| 🦈 Wireshark Investigation | PCAP analysis to identify IOCs — suspicious IPs, DNS anomalies — mapped to MITRE ATT&CK | Wireshark |
 | 🚩 SOC Practice Write-ups | TryHackMe / HackTheBox walkthroughs: SIEM investigations, phishing analysis, blue-team detection | TryHackMe, HTB |
 
 > 📌 Write-ups are published in the pinned repositories as labs are completed.
