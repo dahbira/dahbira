@@ -12,9 +12,10 @@
 
 - 🔐 **Cybersecurity Trainee & Intern @ MAPELEAD Limited** — 120-hour intensive, lab-based program (security operations, threat detection, network defense, digital forensics)
 - 🖥️ Building a **home SOC lab** with Wazuh / ELK Stack and simulated attacks
-- 🌱 Sharpening skills daily on **TryHackMe & HackTheBox**
+- 🌱 Sharpening skills daily on **TryHackMe & HackTheBox** — [daily study notes here](https://github.com/dahbira/security-daily-notes)
 - 🎓 Preparing for **CompTIA Security+ (SY0-701)**
 - 🤝 Open to **entry-level SOC Analyst** and **IT Support** roles — remote, worldwide
+- 🌐 Portfolio: **[dahbira.github.io](https://dahbira.github.io)**
 - 📫 Reach me: **teegoldkbs97@gmail.com** · Lagos, Nigeria
 
 ---
@@ -47,8 +48,8 @@
 | 🖥️ [Virtualized Lab Portfolio](https://github.com/dahbira/virtualized-lab-portfolio) | Secure two-VM lab in VirtualBox — Windows 11 + Ubuntu 22.04 on an isolated 192.168.1.0/24 segment, hardened with host firewalls and key-only SSH, verified end to end | VirtualBox, Netplan, UFW, PowerShell |
 | 🔍 [Vulnerability Assessment](https://github.com/dahbira/vulnerability-assessment-lab) | Client-style assessment of the lab network — Nmap + Nessus/OpenVAS scanning, CVSS v3.1-rated findings, prioritized remediation plan | Nmap, Nessus, OpenVAS |
 | ☁️ [Cloud Security Assessment](https://github.com/dahbira/cloud-security-assessment) | FinTrust Bank case study — risk analysis of an exposed cloud portal, hardened target architecture with diagrams, shared responsibility mapping, verification plan | IAM, VPC, WAF, KMS |
+| 📓 [Security Daily Notes](https://github.com/dahbira/security-daily-notes) | Daily Security+ study notes and home-SOC lab log — new content committed every day | Security+, Wazuh, Blue Team |
 | 🛡️ Home SOC Lab | Virtual SOC environment monitoring endpoints; simulated attacks with full detection timeline (attack → alert → triage) | Wazuh, ELK, Sysmon |
-| 🚩 SOC Practice Write-ups | TryHackMe / HackTheBox walkthroughs: SIEM investigations, phishing analysis, blue-team detection | TryHackMe, HTB |
 
 > 📌 Write-ups are published in the pinned repositories as labs are completed.
 
@@ -69,6 +70,7 @@
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-dahbira.github.io-00F48E?style=for-the-badge&logo=google-chrome&logoColor=black)](https://dahbira.github.io)
 [![Email](https://img.shields.io/badge/Email-teegoldkbs97@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:teegoldkbs97@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Toheeb_Adigun-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/toheeb-adigun-a57864380)
 [![GitHub](https://img.shields.io/badge/GitHub-dahbira-181717?style=for-the-badge&logo=github)](https://github.com/dahbira)
