@@ -11,7 +11,7 @@
 ## 🛡️ About Me
 
 - 🔐 **Cybersecurity Trainee & Intern @ MAPELEAD Limited** — 120-hour intensive, lab-based program (security operations, threat detection, network defense, digital forensics)
-- 🖥️ Building a **home SOC lab** with Wazuh / ELK Stack and simulated attacks
+- 🖥️ Planning a **home SOC lab** with Wazuh; progress and evidence will be published in the daily-notes repository
 - 🌱 Sharpening skills daily on **TryHackMe & HackTheBox** — [daily study notes here](https://github.com/dahbira/security-daily-notes)
 - 🎓 Preparing for **CompTIA Security+ (SY0-701)**
 - 🤝 Open to **entry-level SOC Analyst** and **IT Support** roles — remote, worldwide
@@ -45,13 +45,13 @@
 
 | Project | Description | Tools |
 |---------|-------------|-------|
-| 🖥️ [Virtualized Lab Portfolio](https://github.com/dahbira/virtualized-lab-portfolio) | Secure two-VM lab in VirtualBox — Windows 11 + Ubuntu 22.04 on an isolated 192.168.1.0/24 segment, hardened with host firewalls and key-only SSH, verified end to end | VirtualBox, Netplan, UFW, PowerShell |
-| 🔍 [Vulnerability Assessment](https://github.com/dahbira/vulnerability-assessment-lab) | Client-style assessment of the lab network — Nmap + Nessus/OpenVAS scanning, CVSS v3.1-rated findings, prioritized remediation plan | Nmap, Nessus, OpenVAS |
+| 🖥️ [Virtualized Lab Portfolio](https://github.com/dahbira/virtualized-lab-portfolio) | Two-VM VirtualBox lab design and configuration record — host-only networking, host firewall policy, key-only SSH, and a checklist for evidence-backed verification | VirtualBox, Netplan, UFW, PowerShell |
+| 🔍 [Vulnerability Assessment](https://github.com/dahbira/vulnerability-assessment-lab) | Assessment plan for the isolated lab — scope, evidence standards, scanning and validation methodology, remediation guidance; no scan results published yet | Nmap, Nessus/OpenVAS (planned) |
 | ☁️ [Cloud Security Assessment](https://github.com/dahbira/cloud-security-assessment) | FinTrust Bank case study — risk analysis of an exposed cloud portal, hardened target architecture with diagrams, shared responsibility mapping, verification plan | IAM, VPC, WAF, KMS |
-| 📓 [Security Daily Notes](https://github.com/dahbira/security-daily-notes) | Daily Security+ study notes and home-SOC lab log — new content committed every day | Security+, Wazuh, Blue Team |
-| 🛡️ Home SOC Lab | Virtual SOC environment monitoring endpoints; simulated attacks with full detection timeline (attack → alert → triage) | Wazuh, ELK, Sysmon |
+| 📓 [Security Daily Notes](https://github.com/dahbira/security-daily-notes) | Security+ study notes and the planned home-SOC track; currently includes a phishing triage and detection note | Security+, KQL, Blue Team |
+| 🛡️ Home SOC Lab — Next Steps | Planned Wazuh monitoring project; installation, endpoint telemetry, simulations, and detection timelines will be documented only after completion | Wazuh (planned) |
 
-> 📌 Write-ups are published in the pinned repositories as labs are completed.
+> 📌 Project READMEs distinguish documented design and planned work from evidence-backed results.
 
 ---
 
