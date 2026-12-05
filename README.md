@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Toheeb%20Adigun%20Gbolahan&fontSize=36&fontColor=fff&animation=twinkling&fontAlignY=32" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Aspiring+SOC+Analyst+🛡️;SIEM+%C2%B7+Threat+Detection+%C2%B7+Incident+Triage;Blue+Team+%7C+Blue+Team+%7C+Blue+Team+🔵;Always+learning%2C+always+hunting+🚀)](https://github.com/dahbira)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=SOC+Analyst+%28Entry-Level%29+🛡️;SIEM+%C2%B7+Threat+Detection+%C2%B7+Incident+Triage;Blue+Team+%7C+Blue+Team+%7C+Blue+Team+🔵;Always+learning%2C+always+hunting+🚀)](https://github.com/dahbira)
 
 </div>
 
